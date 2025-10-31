@@ -1,0 +1,61 @@
+:root{
+  --container-width: 980px;
+  --accent: #f7941d; /* FPT cam */
+  --muted: #6b6b6b;
+  --soft: #f8f8f8;
+}
+*{box-sizing:border-box}
+body{font-family: 'Arial', sans-serif;margin:0;color:#222;background:#fff}
+.container{width:var(--container-width);margin:0 auto}
+
+/* Header */
+.header{background:#fff;border-bottom:1px solid #eee}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+.nav a{margin:0 12px;color:#333;text-decoration:none;font-size:14px}
+.auth button{margin-left:8px;padding:8px 12px;border-radius:8px;border:1px solid #ddd}
+.btn-primary{background:var(--accent);color:white;border:none;font-weight:600}
+.btn-outline{background:white}
+
+/* Hero / Banner */
+.hero{padding:26px 0}
+.banner img{width:100%;height:220px;object-fit:cover;border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,0.06)}
+
+/* Section title */
+.section-title{font-weight:800;text-align:center;margin:34px 0 18px;letter-spacing:0.5px;color:#111}
+
+/* Who grid (3 cards) */
+.who-grid{display:flex;gap:22px;justify-content:center;align-items:stretch}
+.object-card{width:300px;border:1px solid #eee;border-radius:10px;background:white;padding:12px;box-shadow:0 6px 20px rgba(0,0,0,0.03);transition:transform .18s ease, box-shadow .18s}
+.object-card:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(0,0,0,0.08)}
+.card-image img{width:100%;height:160px;object-fit:cover;border-radius:8px}
+.card-title{font-size:13px;color:#2b65d9;margin:10px 0 6px;font-weight:800}
+.card-sub{font-weight:700;color:#1f2b4a;font-size:14px;margin-bottom:6px}
+.card-desc{font-size:12px;color:var(--muted);line-height:1.4}
+
+/* Tech / subjects row */
+.techs-section{padding:20px 0 60px}
+.tech-row{display:flex;gap:26px;justify-content:center;align-items:center;margin-top:8px}
+.subject-item{width:90px;height:90px;border-radius:50%;background:#fff;border:1px solid #eee;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:10px;box-shadow:0 6px 16px rgba(0,0,0,0.03)}
+.subject-item img{width:60px;height:60px;object-fit:contain}
+.subject-name{margin-top:8px;font-size:12px;color:#333}
+
+/* text under techs */
+.tech-desc{max-width:760px;margin:18px auto;color:var(--muted);font-size:13px;text-align:center}
+
+/* Footer */
+.footer{border-top:1px solid #eee;padding:18px 0;text-align:center;color:var(--muted)}
+.footer-inner p{margin:4px 0}
+.footer-inner small{display:block;margin-top:6px}
+
+/* Responsive */
+@media (max-width: 1024px){
+  :root{--container-width:92%}
+  .who-grid{flex-wrap:wrap;justify-content:center}
+  .object-card{width:280px}
+}
+@media (max-width: 600px){
+  .nav{display:none}
+  .banner img{height:160px}
+  .who-grid{flex-direction:column;gap:14px}
+  .tech-row{flex-wrap:wrap}
+}

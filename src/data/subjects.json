@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "subject": "ReactJS",
+    "description": "With a program design that includes 04 semesters...",
+    "image": "https://i.imgur.com/7oQzQvK.png"
+  },
+  {
+    "id": 2,
+    "subject": "PHP",
+    "description": "With a program design that includes 04 semesters...",
+    "image": "https://i.imgur.com/0C2g3Fv.png"
+  },
+  {
+    "id": 3,
+    "subject": ".NET",
+    "description": "With a program design that includes 04 semesters...",
+    "image": "https://i.imgur.com/4Q6z6Zb.png"
+  }
+]
